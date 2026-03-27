@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/CatalogFragment">
+
+    <fragment
+        android:id="@+id/CatalogFragment"
+        android:name="com.example.libjourney.Catalog"
+        android:label="Каталог"
+        tools:layout="@layout/fragment_catalog">
+    </fragment>
+    <fragment
+        android:id="@+id/QuotesFragment"
+        android:name="com.example.libjourney.Quotes"
+        android:label="Цитаты"
+        tools:layout="@layout/fragment_quotes">
+    </fragment>
+    <fragment
+        android:id="@+id/SettingsFragment"
+        android:name="com.example.libjourney.Settings"
+        android:label="Настройки"
+        tools:layout="@layout/fragment_settings">
+    </fragment>
+    <fragment
+        android:id="@+id/ReadingBookFragment"
+        android:name="com.example.libjourney.ReadingBookFragment"
+        android:label="Чтение"
+        tools:layout="@layout/fragment_reading_book">
+    </fragment>
+</navigation>
